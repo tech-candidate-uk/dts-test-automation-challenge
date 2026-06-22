@@ -21,7 +21,6 @@
     "test-automation",
     "login"
   ],
-  "author": "",
   "license": "ISC",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
