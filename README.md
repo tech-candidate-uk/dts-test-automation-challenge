@@ -84,11 +84,11 @@ After a run, an HTML report (with screenshots, video, and trace on failure) is g
 
 The GitHub Actions workflow (`.github/workflows/playwright.yml`) runs on every push/PR to `main`. It requires the following repository variables to be set under **Settings → Secrets and variables → Actions → Variables** before the workflow will pass:
 
-| Variable | Value for this challenge |
-|---|---|
-| `BASE_URL` | `https://www.saucedemo.com` |
-| `VALID_USERNAME` | `standard_user` |
-| `VALID_PASSWORD` | `secret_sauce` |
+| Variable         | Value for this challenge    |
+| ---------------- | --------------------------- |
+| `BASE_URL`       | `https://www.saucedemo.com` |
+| `VALID_USERNAME` | `standard_user`             |
+| `VALID_PASSWORD` | `secret_sauce`              |
 
 These are configured as **variables**, not secrets, since none of the values used here are sensitive (a public demo URL and SauceDemo's own publicly documented test account). The framework reads them the same way locally (via `.env`) and in CI (via these repository variables) - there's no hardcoded fallback in either environment, so a missing variable fails loudly rather than silently running against an unintended default.
 
