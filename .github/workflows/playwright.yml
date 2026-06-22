@@ -47,7 +47,7 @@ jobs:
           CI: true
           BASE_URL: ${{ vars.BASE_URL }}
           VALID_USERNAME: ${{ vars.VALID_USERNAME }}
-          VALID_PASSWORD: ${{ vars.VALID_PASSWORD }}
+          VALID_PASSWORD: ${{ secrets.VALID_PASSWORD }}
 
       - name: Publish test summary
         if: always()
